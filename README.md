@@ -2,7 +2,15 @@
 
 An offline workout tracker for lifters who want to plan their week, log sets quickly between rests, and see how their lifts change over time. No account is required.
 
-> **Android APK coming soon.** The first public APK will be available on [GitHub Releases](https://github.com/YashVishnoi47/Workout-Ethics/releases). Installation instructions and release notes will accompany the download. Until then, you can [run the app from source](#run-from-source).
+**[Download the Android APK](https://github.com/YashVishnoi47/Workout-Ethics/releases/download/v1.0.7/Workout-Ethics-1.0.7-arm64-v8a.apk)** · [Release notes and checksum](https://github.com/YashVishnoi47/Workout-Ethics/releases/tag/v1.0.7) · [Build from source](#run-from-source) · [MIT license](LICENSE)
+
+### Install on Android
+
+1. Check that your phone runs **Android 8.0 or newer** with a **64-bit ARM** system.
+2. Download the APK on your phone and open it from Downloads. If prompted, allow installation from the app opening the file. You can turn that permission off again afterward.
+3. Open Workout Ethics and choose your first routine in **Plan**. You can start logging immediately without Expo Go.
+
+Already using an earlier build? Export your workouts in **Settings** before switching. If Android reports a signing conflict, keep the existing installation until you have a backup.
 
 ![Bench press, lat pulldown and squat training](assets/training-photos.png)
 
@@ -93,7 +101,7 @@ To build through EAS, sign in with the EAS CLI, link your own Expo project with 
 eas build -p android --profile preview
 ```
 
-## Tests and feedback
+## Tests
 
 Run the exercise library, backup, import, and rep-counting tests from the project root.
 
@@ -101,4 +109,6 @@ Run the exercise library, backup, import, and rep-counting tests from the projec
 node --test utils/exerciseLibrary.test.mjs utils/workoutExport.test.mjs utils/workoutExportSave.test.mjs utils/workoutImport.test.mjs features/cameraRepCounter/repCounterEngine.test.mjs
 ```
 
-[Report an issue](https://github.com/YashVishnoi47/Workout-Ethics/issues) with your device model, OS version, steps to reproduce, and what you expected to happen. Please leave personal workout backups out of public reports.
+## License
+
+The public Workout Ethics source code is available under the [MIT License](LICENSE). Third-party libraries and downloaded models retain their own licenses.
