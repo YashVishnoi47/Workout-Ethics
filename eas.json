@@ -1,0 +1,28 @@
+{
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "pnpm": "10.13.1"
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "pnpm": "10.13.1"
+    },
+    "production": {
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "pnpm": "10.13.1"
+    }
+  },
+  "cli": {
+    "appVersionSource": "remote"
+  }
+}
